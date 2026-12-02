@@ -1,0 +1,19 @@
+# sass pulls in @parcel/watcher for `sass --watch`, which Vite never uses; its
+# install script only builds a native fallback, so it stays off.
+allowBuilds:
+  '@parcel/watcher': false
+
+# The latest conventionalcommits preset renders release notes only with
+# conventional-changelog-writer 9, and the latest release-notes-generator and
+# commit-analyzer, which semantic-release brings, still ask for 8. Drop this
+# once they take 9.
+overrides:
+  conventional-changelog-writer: ^9.3.0
+
+# These releases are newer than pnpm's minimum release age, and are let
+# through so the project is on the latest of everything. Remove each entry
+# once it is a day old, so the age check covers it again.
+minimumReleaseAgeExclude:
+  - '@testing-library/user-event@14.6.14'
+  - '@vitejs/plugin-react@6.3.1'
+  - vite@8.4.1
