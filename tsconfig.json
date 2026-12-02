@@ -5,9 +5,8 @@
 		"module": "ESNext",
 		"moduleResolution": "bundler",
 		"jsx": "react-jsx",
-		"baseUrl": ".",
 		"paths": {
-			"@/*": ["src/*"]
+			"@/*": ["./src/*"]
 		},
 		"types": ["vite/client", "vitest/globals", "@testing-library/jest-dom"],
 		"useDefineForClassFields": true,
